@@ -3,7 +3,7 @@
   "description": "A simple GitHub App to emojify comments on command.",
   "main": "lib/server.js",
   "scripts": {
-    "start": "node lib/server.js",
+    "start": "node init && node lib/server.js",
     "setup": "cp config.json.example config.json"
   },
   "dependencies": {
